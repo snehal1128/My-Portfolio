@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snehal Mahesh Shaha | Portfolio</title>
+    <meta name="description" content="A personal portfolio website for showcasing projects and skills.">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="100">
+
+    <!-- Navbar -->
+    <nav id="navbar" class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">Snehal Shaha</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <!-- Resume Button in Navbar -->
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero-section text-white text-center d-flex align-items-center">
+        <div class="container">
+            <h1 class="display-3">Hi, I'm Snehal</h1>
+            <p class="lead">I'm a <span id="typed-text"></span></p>
+            <a href="#projects" class="btn btn-primary btn-lg mt-3">View My Work</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- About Section -->
+        <section id="about" class="py-5">
+            <div class="container">
+                <h2 class="section-title text-center mb-5" data-aos>About Me</h2>
+                <div class="row align-items-center">
+                    <div class="col-lg-4 text-center" data-aos>
+                        <img src="Image.jpg" class="img-fluid rounded-circle mb-4 mb-lg-0" alt="Snehal Shaha">
+                    </div>
+                    <div class="col-lg-8" data-aos>
+                        <p class="lead">Hello! I'm a passionate and results-driven developer based in Pune. With a strong foundation in web technologies, I specialize in creating modern, responsive, and user-friendly web applications.I thrive on turning complex problems into simple, beautiful, and intuitive designs. When I'm not coding, I enjoy Dancing, Reading and exploring the latest trends in technology.</p>
+                      
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-5 bg-light">
+            <div class="container">
+                <h2 class="section-title text-center mb-5" data-aos>My Skills</h2>
+                <div class="row text-center">
+                    <div class="col-md-3 col-sm-6 mb-4" data-aos><div class="skill-icon"><i class="fab fa-html5 fa-3x"></i><p>HTML5</p></div></div>
+                    <div class="col-md-3 col-sm-6 mb-4" data-aos><div class="skill-icon"><i class="fab fa-css3-alt fa-3x"></i><p>CSS3</p></div></div>
+                    <div class="col-md-3 col-sm-6 mb-4" data-aos><div class="skill-icon"><i class="fab fa-js-square fa-3x"></i><p>Java</p></div></div>
+                    <div class="col-md-3 col-sm-6 mb-4" data-aos><div class="skill-icon"><i class="fab fa-bootstrap fa-3x"></i><p>MySQL</p></div></div>
+                    <div class="col-md-3 col-sm-6 mb-4" data-aos><div class="skill-icon"><i class="fab fa-react fa-3x"></i><p>Python</p></div></div>
+                    <div class="col-md-3 col-sm-6 mb-4" data-aos><div class="skill-icon"><i class="fab fa-node-js fa-3x"></i><p>C</p></div></div>
+                    <div class="col-md-3 col-sm-6 mb-4" data-aos><div class="skill-icon"><i class="fab fa-git-alt fa-3x"></i><p>C++</p></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-5">
+            <div class="container">
+                <h2 class="section-title text-center mb-5" data-aos>My Projects</h2>
+                <div class="row justify-content-center">
+                    <div class="col-lg-4 col-md-6 mb-4" data-aos>
+                        <div class="card project-card h-100">
+                            <img src="Project 1.png" class="card-img-top" alt="Project 1">
+                            <div class="card-body">
+                                <h5 class="card-title">Virtual Plant Heaven</h5>
+                                <p class="card-text">Virtual Plant Heaven is an online platform for plant lovers, offering a wide range of plants with care tips, easy shopping (cart & wishlist), and secure checkout, making plant buying simple, informative, and enjoyable.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 mb-4" data-aos>
+                        <div class="card project-card h-100">
+                            <img src="Project 2.png" class="card-img-top" alt="Project 2">
+                            <div class="card-body">
+                                <h5 class="card-title">EmoTune</h5>
+                                <p class="card-text">Emotune is a music-based emotional wellness app that curates songs and playlists according to your mood, helping users relax, focus, or uplift their spirits while providing a personalized listening experience.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-5 bg-light">
+            <div class="container text-center">
+                <h2 class="section-title mb-4" data-aos>Get In Touch</h2>
+                <p class="lead mb-4" data-aos>I'm currently available for freelance work and open to new opportunities. Feel free to reach out!</p>
+                <a href="mailto:snehalshaha1128@gmail.com" class="btn btn-primary btn-lg mb-4" data-aos>Email Me</a>
+                <!-- Resume Button -->
+                <a href="Snehal_Shaha_Resume.pdf" download class="btn btn-success btn-lg mb-4" data-aos>
+                    <i class="fa fa-download"></i> Download Resume
+                </a>
+                <div class="social-icons" data-aos>
+                    <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/shahasnehal/" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-3">
+        <div class="container">
+            <p>&copy; 2025 Snehal Shaha. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

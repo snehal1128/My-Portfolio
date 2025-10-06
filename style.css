@@ -1,0 +1,129 @@
+:root {
+    --primary-color: #007bff;
+    --secondary-color: #6c757d;
+    --bg-dark: #212529;
+    --bg-light: #f8f9fa;
+    --font-family: 'Poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: #fff;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    transition: background-color 0.3s ease-in-out;
+}
+.navbar-brand {
+    font-weight: 700;
+}
+.nav-link {
+    font-weight: 600;
+    transition: color 0.2s;
+}
+.nav-link:hover, .navbar-nav .nav-link.active {
+    color: var(--primary-color) !important;
+}
+
+/* Hero Section */
+.hero-section {
+    min-height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://i.pinimg.com/736x/84/a0/65/84a06571171c3215f809ab91b12f2bba.jpg') no-repeat center center;
+    background-size: cover;
+}
+.hero-section .lead {
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+#typed-text {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+/* Section Title */
+section {
+    padding: 80px 0;
+}
+.section-title {
+    font-weight: 700;
+    position: relative;
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+}
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background-color: var(--primary-color);
+    border-radius: 2px;
+}
+
+/* Skills */
+.skill-icon {
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.skill-icon i {
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+.skill-icon:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Projects */
+.project-card {
+    border: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Contact */
+.social-icons .social-icon {
+    font-size: 2rem;
+    color: var(--bg-dark);
+    margin: 0 15px;
+    transition: color 0.3s ease;
+}
+.social-icons .social-icon:hover {
+    color: var(--primary-color);
+}
+
+/* Resume Button */
+.btn-success {
+    background-color: #28a745;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+.btn-success:hover {
+    background-color: #218838;
+}
+
+/* Animation */
+[data-aos] {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+[data-aos].is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
